@@ -1,0 +1,10 @@
+# Versions recorded by the author-supplied sensitivity metadata:
+scikit-learn==1.9.0
+xgboost==3.2.0
+# Other package versions from the reference training run were not recorded.
+numpy
+pandas
+matplotlib
+shap
+ipython
+jupyter

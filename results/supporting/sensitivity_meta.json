@@ -1,0 +1,13 @@
+{
+  "train_n": 41953,
+  "test_n": 10489,
+  "minority_train_n": 2623,
+  "minority_test_n": 705,
+  "prevalence": 0.06721327104585756,
+  "sklearn": "1.9.0",
+  "xgboost": "3.2.0",
+  "class_weights": {
+    "0": 7.997140678612276,
+    "1": 0.5333460462751081
+  }
+}

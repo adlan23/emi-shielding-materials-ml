@@ -1,0 +1,44 @@
+{
+  "source_zip_sha256": {
+    "EMI_Baseline_Data_and_Notebook.zip": "6744ae156d5f184d70143de139a81633a5bb50709b44fc64db515111e9444e0a",
+    "EMI_S2_Class_Weighted_Sensitivity_Code_and_Outputs.zip": "27ac385716d9cccef34db766125a8bef35a84829ee7c68bb415bec871f73bdc8"
+  },
+  "source_csv_sha256": "4a7dc1f85b5cd1ce47ac33c0c116323c3aa5947d413e97d9e12b7360059da322",
+  "selected_columns_csv_sha256": "8892c14977e4cb3a67ba39525d91ca8448d8444861cd39d50746c97254fa1441",
+  "records": 89093,
+  "retained": 52442,
+  "class_counts": {
+    "1": 49114,
+    "0": 3328
+  },
+  "predictors": [
+    "density",
+    "volume",
+    "formation_energy_per_atom",
+    "energy_above_hull",
+    "density_volume_ratio",
+    "stability_index",
+    "energy_density",
+    "volume_energy"
+  ],
+  "training_rows": 41953,
+  "test_rows": 10489,
+  "minority_train": 2623,
+  "minority_test": 705,
+  "holdout_ids_labels_order_match": true,
+  "sensitivity_metrics_recomputed_from_predictions": 50,
+  "manuscript_table_4_display_values_match": true,
+  "manuscript_tables_2_3_5_6_match": true,
+  "baseline_cells_ast_match_except_configuration_and_status": true,
+  "sensitivity_body_matches_byte_for_byte": true,
+  "model_refits_performed": false,
+  "verification_environment": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  },
+  "submission_figure_pairs_visually_checked": 6,
+  "all_python_scripts_syntax_checked": true,
+  "unavailable_reference_output": "Full top-30 ranking CSV; saved notebook only shows eight representative candidates."
+}

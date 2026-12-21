@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and this versioned repository."
+title: "Explainable machine learning and physics-guided feature engineering for interpretable discovery of electromagnetic interference shielding materials"
+version: "1.0.0"
+repository-code: "https://github.com/adlan23/emi-shielding-materials-ml"
+license: MIT
+type: software
+authors:
+  - family-names: Tan
+    given-names: Tian Swee
+  - family-names: Rehman
+    given-names: Tariq
+  - family-names: Jaganathan
+    given-names: Saravana Kumar
+  - family-names: Sheikh
+    given-names: Jahanzeb
+  - family-names: Anuar
+    given-names: Ahmad Adlan
+  - family-names: You
+    given-names: Kok Yeow
+  - family-names: Dewan
+    given-names: Raimi
+  - family-names: Hum
+    given-names: Yan Chai
+  - family-names: Lim
+    given-names: Yeou Jiann
+  - family-names: Tan
+    given-names: Michael Loong Peng
+  - family-names: Shahar
+    given-names: Norazman
+  - family-names: Lai
+    given-names: Khin Wee
+keywords:
+  - electromagnetic interference
+  - materials informatics
+  - candidate screening
+  - machine learning
+  - reproducibility

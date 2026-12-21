@@ -1,0 +1,4 @@
+Dataset stage,Selection criterion / description,Value
+Raw Materials Project dataset,All extracted inorganic materials before filte...,"89,093 materials"
+Stable / near-stable subset,energy_above_hull < 0.1 eV,"52,442 materials"
+Final ML feature space,Selected base descriptors + engineered physics...,8 descriptors

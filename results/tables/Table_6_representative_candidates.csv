@@ -1,0 +1,9 @@
+Candidate,Material ID,Density (g/cm3),Band gap (eV),Energy above hull (eV/atom)
+CuAu,mp-crtdl,14.09,0.0,0.072
+FeIr,mp-crscd,15.16,0.0,0.064
+NiPt,mp-crkvc,15.70,0.0,0.040
+TaCo2,mp-crf,13.31,0.0,0.042
+Fe2CuNiPt4,mp-crrth,15.29,0.0,0.033
+CoRh,mp-crtqw,10.32,0.0,0.082
+WC,mp-cuw,15.55,0.0,0.000
+AgAu,mp-cpiit,14.44,0.0,0.016
