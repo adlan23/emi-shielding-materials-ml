@@ -1,6 +1,6 @@
 # Explainable machine learning and physics-guided feature engineering for interpretable discovery of electromagnetic interference shielding materials
 
-**Reproducibility package — version 1.0.0.** This repository accompanies the manuscript; a journal publication DOI is not yet available.
+**Reproducibility package — version 1.0.1.** This repository accompanies the manuscript; a journal publication DOI is not yet available. Version 1.0.1 updates archival and citation metadata only; the v1.0.0 data snapshot, code and reference results are unchanged.
 
 This repository accompanies the PLOS ONE submission prepared by the authors. It uses calculated structural, thermodynamic, electronic and magnetic properties from the Materials Project to define a heuristic *candidate* classification and compare five supervised classifiers. The labels are not measured shielding effectiveness or evidence of validated EMI shielding performance.
 

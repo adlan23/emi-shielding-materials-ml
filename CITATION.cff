@@ -1,10 +1,19 @@
 cff-version: 1.2.0
 message: "Please cite the accompanying manuscript and this versioned repository."
-title: "Explainable machine learning and physics-guided feature engineering for interpretable discovery of electromagnetic interference shielding materials"
-version: "1.0.0"
+title: "Explainable machine learning and physics-guided feature engineering for interpretable discovery of electromagnetic interference shielding materials: reproducibility package"
+version: "1.0.1"
 repository-code: "https://github.com/adlan23/emi-shielding-materials-ml"
 license: MIT
 type: software
+abstract: >-
+  Research reproducibility package containing a selected Materials Project
+  data snapshot, processed descriptors, exact holdout split, analysis notebook
+  and scripts, saved predictions, metrics and figures. Labels are heuristic
+  material-screening candidates, not measured EMI shielding effectiveness.
+  Version 1.0.1 changes archival metadata only; the scientific content is
+  unchanged from v1.0.0. The MIT license covers author-created code and outputs;
+  third-party Materials Project data retain their attribution and applicable
+  terms (see LICENSE_NOTICE.md and data/README.md).
 authors:
   - family-names: Tan
     given-names: Tian Swee
