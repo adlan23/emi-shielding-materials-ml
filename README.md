@@ -1,5 +1,7 @@
 # Explainable machine learning and physics-guided feature engineering for interpretable discovery of electromagnetic interference shielding materials
 
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25474362.svg)](https://doi.org/10.5281/zenodo.25474362)
+
 **Reproducibility package — version 1.0.1.** This repository accompanies the manuscript; a journal publication DOI is not yet available. Version 1.0.1 updates archival and citation metadata only; the v1.0.0 data snapshot, code and reference results are unchanged.
 
 This repository accompanies the PLOS ONE submission prepared by the authors. It uses calculated structural, thermodynamic, electronic and magnetic properties from the Materials Project to define a heuristic *candidate* classification and compare five supervised classifiers. The labels are not measured shielding effectiveness or evidence of validated EMI shielding performance.
@@ -64,4 +66,4 @@ The notebook and script retain legacy output filenames for traceability. The sav
 
 The author-supplied baseline README identifies the original extract as Materials Project data under CC BY 4.0. The data archive documents attribution, column selection and checksums; the database release and retrieval date are unknown in the supplied files. The authors confirmed permission to release the code under the MIT License and to redistribute the selected data subject to the Materials Project terms. Code and data licensing are separate; see [LICENSE](LICENSE). Further details: [data notes](data/README.md) and [licensing notice](LICENSE_NOTICE.md).
 
-Citation metadata in CITATION.cff uses the manuscript byline. Cite the versioned repository at https://github.com/adlan23/emi-shielding-materials-ml. The journal article is not represented as published. An archival DOI will be added once the Zenodo record is verified.
+Citation metadata in CITATION.cff uses the manuscript byline. Cite the versioned repository at https://github.com/adlan23/emi-shielding-materials-ml. The journal article is not represented as published. The verified Zenodo archive for version 1.0.1 is available at [https://doi.org/10.5281/zenodo.25474362](https://doi.org/10.5281/zenodo.25474362). Use this version-specific DOI for reproducibility; the concept DOI [10.5281/zenodo.25474359](https://doi.org/10.5281/zenodo.25474359) refers to all versions.

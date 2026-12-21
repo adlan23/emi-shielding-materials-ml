@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the accompanying manuscript and this versioned repository."
 title: "Explainable machine learning and physics-guided feature engineering for interpretable discovery of electromagnetic interference shielding materials: reproducibility package"
 version: "1.0.1"
+doi: "10.5281/zenodo.25474362"
 repository-code: "https://github.com/adlan23/emi-shielding-materials-ml"
 license: MIT
 type: software
